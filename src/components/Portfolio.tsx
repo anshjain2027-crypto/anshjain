@@ -17,7 +17,7 @@ import { Reveal } from "./Reveal";
 const PORTRAIT = "/ansh.jpg";
 const EMAIL = "ansh.jain2027@mastersunion.org";
 const PHONE = "+91 8989147035";
-const LINKEDIN = "https://www.linkedin.com/in/ansh-jain-8821401b2";
+const LINKEDIN = "https://www.linkedin.com/in/anshjainn";
 
 const skills = [
   "Valuation",
@@ -525,7 +525,7 @@ export function Portfolio() {
                 className="flex items-center gap-3 rounded-md border border-border bg-card px-4 py-3 text-sm transition-colors hover:border-primary hover:text-primary"
               >
                 <Linkedin size={16} className="shrink-0 text-primary" />
-                <span className="truncate">linkedin.com/in/ansh-jain-8821401b2</span>
+                <span className="truncate">linkedin.com/in/anshjainn</span>
               </a>
             </div>
           </Reveal>
